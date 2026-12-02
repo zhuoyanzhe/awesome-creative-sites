@@ -52,6 +52,9 @@
 ## 小游戏
  
 - [Messenger](https://messenger.abeto.co/) — abeto 工作室出品的免费浏览器游戏，在一颗小到能看见地平线弧度的星球上送快递，还有轻量级多人联机。
+- [战舰工坊](https://antgames.ai/zh/play/warship-workshop/) — Ant Games 出品的免费 3D 太空战舰建造与自动对战网页游戏（Three.js / WebGL2），289 种零件、30 种船体，冲击 1000 名次天梯。
+- [桥梁压力测试](https://antgames.ai/zh/play/bridge-stress-test/) — 免费网页物理造桥模拟游戏，用木材、麻绳、铁和钢材搭桥试车，带实时受力颜色显示与慢动作断裂回放，共 60 关。
+- [孤星破暗](https://antgames.ai/zh/play/star-against-the-dark/) — 自研 HDR WebGL2 渲染的免费太空肉鸽割草游戏，环绕恒星的行星即武器，行星连珠发射光束，五个纪元与五个首领。
 ## License
 
 代码部分使用 [MIT License](LICENSE)；每个收录网站的版权归其原作者所有，本仓库仅作展示与索引用途。
